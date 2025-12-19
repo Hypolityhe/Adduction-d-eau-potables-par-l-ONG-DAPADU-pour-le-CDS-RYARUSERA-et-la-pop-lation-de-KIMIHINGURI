@@ -1,0 +1,2 @@
+# Adduction-d-eau-potables-par-l-ONG-DAPADU-pour-le-CDS-RYARUSERA-et-la-pop-lation-de-KIMIHINGURI
+Projet de restauration du réseau d’adduction d’eau potable de Rutemba, appuyé par DAPADU. Il inclut la réhabilitation de trois captages, de la chambre de départ, le captage de la source de Kimihinguri et la construction d’un aqueduc pour desservir la population de Kimihinguri, améliorant l’accès durable à l’eau potable.
